@@ -1,0 +1,208 @@
+/* 🌐 Role Selection Container */
+.role-selection-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+/* 🏷️ Header */
+.role-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  animation: fadeInDown 0.8s ease;
+}
+
+.role-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: white;
+  margin: 0 0 0.5rem;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.role-subtitle {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+/* 🧩 Role Cards Container */
+.role-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  max-width: 950px;
+  width: 100%;
+}
+
+/* 🎴 Individual Role Card */
+.role-card {
+  background: white;
+  border-radius: 18px;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeInUp 0.8s ease;
+}
+
+.role-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.candidate-card {
+  border-top: 5px solid #42e695;
+}
+
+.recruiter-card {
+  border-top: 5px solid #667eea;
+}
+
+/* 💡 Role Icon */
+.role-icon {
+  font-size: 3.2rem;
+  margin-bottom: 1rem;
+  color: #667eea;
+  animation: bounce 2s infinite;
+}
+
+/* 🧾 Card Title */
+.role-card h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin: 1rem 0 0.8rem;
+}
+
+/* 🗒️ Card Description */
+.role-card p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+/* ✅ Features List */
+.role-features {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+  text-align: left;
+}
+
+.role-features li {
+  padding: 0.6rem 0;
+  color: #444;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.role-features li:last-child {
+  border-bottom: none;
+}
+
+/* 🔘 Role Button */
+.role-button {
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.candidate-button {
+  background: linear-gradient(135deg, #42e695 0%, #3bb2b8 100%);
+  color: white;
+}
+
+.candidate-button:hover {
+  box-shadow: 0 8px 20px rgba(66, 230, 149, 0.4);
+  transform: scale(1.05);
+}
+
+.recruiter-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.recruiter-button:hover {
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+  transform: scale(1.05);
+}
+
+/* 🎬 Animations */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-12px); }
+  60% { transform: translateY(-6px); }
+}
+
+/* 📱 Responsive */
+@media (max-width: 992px) {
+  .role-title {
+    font-size: 2rem;
+  }
+
+  .role-cards {
+    gap: 1.5rem;
+  }
+
+  .role-card {
+    padding: 1.8rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .role-selection-container {
+    padding: 1.5rem 1rem;
+  }
+
+  .role-title {
+    font-size: 1.8rem;
+  }
+
+  .role-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .role-card {
+    padding: 1.5rem;
+  }
+
+  .role-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .role-card p {
+    font-size: 0.9rem;
+  }
+
+  .role-button {
+    font-size: 0.9rem;
+    padding: 0.8rem;
+  }
+}

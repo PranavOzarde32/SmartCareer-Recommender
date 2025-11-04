@@ -1,0 +1,126 @@
+/* PredictionResult.css */
+.result-container {
+  padding: 40px 20px;
+  background-color: #000;
+  color: #fff;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.result-heading {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #00ffaa;
+  z-index: 2;
+  position: relative;
+}
+
+.card-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 20px 0;
+}
+
+.stylish-card {
+  flex: 0 0 33.33%;
+  background: #1a1a1a;
+  border-radius: 16px;
+  margin: 0 10px;
+  padding: 20px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 0 10px #00ffaa50;
+  scroll-snap-align: start;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Force all text inside cards to be white */
+.stylish-card * {
+  color: #fff !important;
+}
+
+.stylish-card h3,
+.stylish-card h4,
+.stylish-card p,
+.stylish-card span,
+.stylish-card div {
+  color: #fff;
+}
+
+.dots-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: #00ffaa;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-button {
+  padding: 10px 20px;
+  background-color: #00ffaa;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-decoration: none;
+}
+.apply-btn {
+  text-decoration: none;
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.apply-btn:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+.nav-button:hover {
+  background-color: #00ddaa;
+  transform: scale(1.05);
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

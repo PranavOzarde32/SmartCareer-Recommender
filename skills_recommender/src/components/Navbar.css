@@ -1,0 +1,145 @@
+/* Navbar Base Styles */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  height: 65px; /* 🔹 Reduced from 80px */
+}
+
+.navbar.scrolled {
+  background: rgba(10, 10, 10, 0.95);
+  box-shadow: 0 2px 20px rgba(0, 224, 255, 0.1);
+}
+
+/* Container */
+.navbar-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  height: 65px; /* Match navbar height */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Brand */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.3rem; /* 🔹 Reduced from 1.6rem */
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+  transform: translateY(-1px);
+}
+
+.brand-icon {
+  font-size: 1.5rem; /* 🔹 Slightly smaller */
+  color: #00e0ff;
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 8px rgba(0, 224, 255, 0.5));
+}
+
+/* Links */
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 1.8rem; /* 🔹 Slightly reduced */
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-size: 0.9rem; /* 🔹 Reduced font size */
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  padding: 0.4rem 0;
+  transition: all 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #00e0ff;
+  text-shadow: 0 0 10px rgba(0, 224, 255, 0.5);
+}
+
+/* Login Button */
+.login-btn {
+  background: linear-gradient(135deg, #00e0ff 0%, #00bfa5 100%);
+  color: #000;
+  font-weight: 600;
+  font-size: 0.85rem; /* 🔹 Compact text */
+  padding: 0.55rem 1.4rem; /* 🔹 Slimmer button */
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 12px rgba(0, 224, 255, 0.3);
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 224, 255, 0.5);
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #00e0ff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 0.4rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .navbar-container {
+    padding: 0 1rem;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .navbar-links {
+    position: fixed;
+    top: 65px; /* 🔹 Match reduced navbar height */
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background: rgba(10, 10, 10, 0.98);
+    backdrop-filter: blur(20px);
+    padding: 1.5rem;
+    transform: translateX(-100%);
+    opacity: 0;
+    transition: all 0.4s ease;
+  }
+
+  .navbar-links.mobile-active {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  .navbar-links a {
+    font-size: 1rem;
+    padding: 0.7rem 0;
+  }
+
+  .login-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

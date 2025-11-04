@@ -1,0 +1,113 @@
+.domain-container {
+  background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+  color: white;
+  min-height: 100vh;
+  padding: 6rem 2rem 3rem;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.highlight-text {
+  color: #4ade80;
+  background: linear-gradient(to right, #4ade80, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.upload-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2.5rem 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  max-width: 520px;
+  margin: 2rem auto;
+  transition: transform 0.3s;
+}
+
+.upload-card:hover {
+  transform: translateY(-4px);
+}
+
+.custom-upload-label {
+  display: inline-block;
+  background-color: #1e293b;
+  color: #fff;
+  padding: 0.6rem 1.3rem;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid #4ade80;
+  transition: background-color 0.3s;
+  margin-top: 1rem;
+}
+
+.custom-upload-label:hover {
+  background-color: #334155;
+}
+
+.upload-card input[type="file"] {
+  display: none;
+}
+
+.file-name {
+  margin: 1rem 0;
+  font-size: 0.95rem;
+  color: #fbbf24;
+}
+
+.detect-btn {
+  background-color: #22d3ee;
+  color: black;
+  border: none;
+  padding: 0.65rem 1.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 1.2rem;
+  transition: background-color 0.3s ease;
+}
+
+.detect-btn:hover {
+  background-color: #0ea5e9;
+}
+
+.popup {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #1e293b;
+  border: 2px dashed #22d3ee;
+  border-radius: 12px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.popup:hover {
+  background-color: #273549;
+}
+
+.popup-confirmation {
+  margin-top: 1rem;
+}
+
+.proceed-btn {
+  background-color: #4ade80;
+  color: black;
+  border: none;
+  padding: 0.5rem 1.3rem;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 0.7rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.proceed-btn:hover {
+  background-color: #22c55e;
+}
